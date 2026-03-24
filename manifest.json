@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Crypto Ticker Overlay",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A configurable crypto ticker overlay that shows live prices anywhere you browse.",
   "author": "mysticalg",
   "homepage_url": "https://github.com/mysticalg/crypto-ticker",
