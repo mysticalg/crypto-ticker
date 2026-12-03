@@ -37,3 +37,5 @@ Notes
 • If you want more exotic coins, ensure you use their correct CoinGecko IDs.
 
 Buy me a coffee: https://buymeacoffee.com/dhooksterm
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
