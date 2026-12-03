@@ -35,3 +35,5 @@ Notes
 • The minimum refresh is 1 minute because browser alarms don't allow smaller periods.
 • Some pages (like chrome:// or the Web Store) do not allow content scripts — the ticker won’t appear there.
 • If you want more exotic coins, ensure you use their correct CoinGecko IDs.
+
+Buy me a coffee: https://buymeacoffee.com/dhooksterm
